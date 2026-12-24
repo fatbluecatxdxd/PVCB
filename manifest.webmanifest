@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Package UT Prototype",
+  "short_name": "Package UT",
+  "description": "Prototype kiểm thử luồng Gói ưu đãi PVcomBank",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f0f1f2",
+  "theme_color": "#ffcf33",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
